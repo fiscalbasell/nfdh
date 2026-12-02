@@ -1,6 +1,6 @@
 {
- "versao": "2.1.31",
+ "versao": "2.1.32",
  "url": "https://github.com/fiscalbasell/nfdh/raw/refs/heads/main/NFSe-Desktop-DFe-Setup.exe",
- "notas": "Entrega mensal automatica: no dia escolhido, o mes anterior de cada empresa vai para uma pasta local ou de rede; Voce marca o que gerar: XML, PDF, planilha e relatorio de apuracao de NFS-e, e XML e PDF de NF-e e CT-e; Uma pasta por empresa ou tudo numa pasta so; Se o computador estiver desligado no dia, a entrega sai quando o programa abrir; O Painel avisa se a pasta estiver fora do ar ou se o mes mudar depois da entrega, com o botao Gerar de novo; Restaurar backup em Configuracoes > Avancado, com confirmacao antes; o indice atual fica guardado e a restauracao pode ser desfeita",
- "sha256": "A5F0A831004302B715684CD1F57E98F1380AB99BB963598D0B4E46606A55BF20"
+ "notas": "Coluna Competencia nas telas de NFS-e emitidas e recebidas, logo depois da Emissao; Em ambar quando a competencia e de outro mes que a emissao, com a dica de em que mes a nota entra na apuracao; Filtra e ordena pela competencia, como as outras colunas",
+ "sha256": "44074404102B3580985750D6C229E987A974F71F5423DB6DC162AF1AE2E82BE0"
 }
