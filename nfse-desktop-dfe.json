@@ -1,6 +1,6 @@
 {
- "versao": "2.1.32",
+ "versao": "2.1.33",
  "url": "https://github.com/fiscalbasell/nfdh/raw/refs/heads/main/NFSe-Desktop-DFe-Setup.exe",
- "notas": "Coluna Competencia nas telas de NFS-e emitidas e recebidas, logo depois da Emissao; Em ambar quando a competencia e de outro mes que a emissao, com a dica de em que mes a nota entra na apuracao; Filtra e ordena pela competencia, como as outras colunas",
- "sha256": "44074404102B3580985750D6C229E987A974F71F5423DB6DC162AF1AE2E82BE0"
+ "notas": "DANFSe no leiaute oficial da NT 008 (DANFSe v2.0), com QR Code, bloco IBS/CBS e marca d'agua de cancelada ou substituida; DANFE das NF-e emitidas a partir de 01/12/2026 no leiaute da NT 2026.010, com IBS, CBS e IS; Selo discreto Gerado por FiscalBase no rodape dos PDFs",
+ "sha256": "3CE9C37EA83BDEEDE276AAC3A08AD4BB942B84B36F03BF9DCF8F2510E99CE5B7"
 }
