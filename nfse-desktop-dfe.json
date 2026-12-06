@@ -2,5 +2,5 @@
  "versao": "2.1.34",
  "url": "https://github.com/fiscalbasell/nfdh/raw/refs/heads/main/NFSe-Desktop-DFe-Setup.exe",
  "notas": "Conferir na Reinf: na Apuracao, consulta na Receita se cada nota com retencao tem o evento na EFD-Reinf (R-4020 e R-2010 nas recebidas, R-2020 nas emitidas com INSS retido), so consulta, nada e enviado; Coluna Reinf com declarado, no prazo, sem evento ou erro, e filtro das pendentes; Colunas da apuracao com largura fixa, arrastavel e guardada",
- "sha256": "9C5D60766411C5000DDA4213698E0B4685C521A16459BC89F9F7DDE583E648A8"
+ "sha256": "C7B1CE0C48BDDDF018C1EF85B19D17DFAE5DB63B475F83F142747678CD79A03D"
 }
