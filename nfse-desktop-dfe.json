@@ -2,5 +2,5 @@
  "versao": "2.1.36",
  "url": "https://github.com/fiscalbasell/nfdh/raw/refs/heads/main/NFSe-Desktop-DFe-Setup.exe",
  "notas": "Enviar para a nuvem (opcional): em Configuracoes > Avancado, cole a chave criada em fiscalbase.com.br/minha-conta (aba Integracoes) e escolha as empresas para consultar as suas notas no ChatGPT, no Claude ou em outra IA; sobem de hora em hora um resumo e uma planilha dos ultimos 3 meses, sem XML, certificado ou senha; nada sobe sem a chave; a assinatura agora e conferida na abertura e a cada 24 h, e sem internet o app segue funcionando por ate 7 dias",
- "sha256": "3F8B7ABD20BA48D7430CFB20B35152ACF2C19FDAA632FE9440A7D72618EAB412"
+ "sha256": "2334215C50EA86BA05EDF9F74260E97AA2A9C67B0AD23E0A3060239576B3B7CB"
 }
