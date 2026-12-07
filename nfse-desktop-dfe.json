@@ -1,6 +1,6 @@
 {
- "versao": "2.1.34",
+ "versao": "2.1.35",
  "url": "https://github.com/fiscalbasell/nfdh/raw/refs/heads/main/NFSe-Desktop-DFe-Setup.exe",
- "notas": "Conferir na Reinf: na Apuracao, consulta na Receita se cada nota com retencao tem o evento na EFD-Reinf (R-4020 e R-2010 nas recebidas, R-2020 nas emitidas com INSS retido), so consulta, nada e enviado; Coluna Reinf com declarado, no prazo, sem evento ou erro, e filtro das pendentes; Colunas da apuracao com largura fixa, arrastavel e guardada",
- "sha256": "C7B1CE0C48BDDDF018C1EF85B19D17DFAE5DB63B475F83F142747678CD79A03D"
+ "notas": "Correcoes de interface: o filtro de coluna mostra todos os valores e o clique funciona na caixinha e no nome; foco visivel no teclado e melhor contraste no tema escuro; nova aba Preferencias com tema, tamanho da fonte, notificacoes e intervalo de sincronizacao; atalhos Ctrl+1 a Ctrl+8 para trocar de tela e Ctrl+F para a busca; na Apuracao, aviso das notas com retencao sem evento na EFD-Reinf ao clicar em Conferir na Reinf; a Licenca mostra so o primeiro nome e o plano aparece no menu; aviso quando o plano vence em 5 dias; menu agora so 'Etiquetas'; Painel sem mudancas",
+ "sha256": "EB4DA3C90143D6ADB730772A27CFBDAF4968F517411D78476073A8B52C007FAA"
 }
