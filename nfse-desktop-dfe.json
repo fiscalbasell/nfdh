@@ -1,6 +1,6 @@
 {
- "versao": "2.1.35",
+ "versao": "2.1.36",
  "url": "https://github.com/fiscalbasell/nfdh/raw/refs/heads/main/NFSe-Desktop-DFe-Setup.exe",
- "notas": "Correcoes de interface: o filtro de coluna mostra todos os valores e o clique funciona na caixinha e no nome; foco visivel no teclado e melhor contraste no tema escuro; nova aba Preferencias com tema, tamanho da fonte, notificacoes e intervalo de sincronizacao; atalhos Ctrl+1 a Ctrl+8 para trocar de tela e Ctrl+F para a busca; na Apuracao, aviso das notas com retencao sem evento na EFD-Reinf ao clicar em Conferir na Reinf; a Licenca mostra so o primeiro nome e o plano aparece no menu; aviso quando o plano vence em 5 dias; menu agora so 'Etiquetas'; Painel sem mudancas",
- "sha256": "EB4DA3C90143D6ADB730772A27CFBDAF4968F517411D78476073A8B52C007FAA"
+ "notas": "Enviar para a nuvem (opcional): em Configuracoes > Avancado, cole a chave criada em fiscalbase.com.br/minha-conta (aba Integracoes) e escolha as empresas para consultar as suas notas no ChatGPT, no Claude ou em outra IA; sobem de hora em hora um resumo e uma planilha dos ultimos 3 meses, sem XML, certificado ou senha; nada sobe sem a chave; a assinatura agora e conferida na abertura e a cada 24 h, e sem internet o app segue funcionando por ate 7 dias",
+ "sha256": "3F8B7ABD20BA48D7430CFB20B35152ACF2C19FDAA632FE9440A7D72618EAB412"
 }
