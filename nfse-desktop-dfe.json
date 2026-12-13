@@ -1,6 +1,6 @@
 {
- "versao": "2.1.37",
+ "versao": "2.1.38",
  "url": "https://github.com/fiscalbasell/nfdh/raw/refs/heads/main/NFSe-Desktop-DFe-Setup.exe",
- "notas": "Correcao: a busca de NF-e e CT-e falhava com [Errno 2] No such file or directory nas empresas que dividem o certificado com uma filial marcada para nao baixar NF-e/CT-e; agora a matriz e as outras filiais voltam a ser consultadas normalmente",
- "sha256": "3248AC16EC6F9ED016904D2157042C8BBDB5FAB358AE11C0D11421690B1A56D0"
+ "notas": "Apuracao: botao Recolher resumo para a tabela mostrar mais notas; ao copiar CNPJ/CPF sai so o numero, sem ponto, traco e barra; nova copia da inscricao estadual do emitente (NF-e/CT-e) e da inscricao municipal do prestador e do tomador (NFS-e); botao direito na linha copia a chave de acesso (ou as chaves das linhas selecionadas); lista vazia por filtro com ilustracao; o X do aviso de versao nova voltou a aparecer",
+ "sha256": "96E64883B91946272680FE15706C9BB41DDBE18234D7332BB5C641721F4087DF"
 }
