@@ -1,6 +1,6 @@
 {
- "versao": "2.1.39",
+ "versao": "2.1.40",
  "url": "https://github.com/fiscalbasell/nfdh/raw/refs/heads/main/NFSe-Desktop-DFe-Setup.exe",
- "notas": "Apuracao com visual novo: cartoes principais com icone e as demais retencoes numa linha compacta, deixando mais notas a vista; aviso de fechamento em faixa com o impacto em servicos e o botao Revisar alteracoes, que mostra so as notas novas, canceladas ou alteradas depois do fechamento; competencia fechada com cadeado; situacao em selo colorido, menu de tres pontos em cada nota e colunas de imposto zeradas no mes escondidas",
- "sha256": "7315BD0BD86D88338F6C9D1D757C99C3DB9EB3FDCFCF47A2B82DC4BF108F0758"
+ "notas": "Botoes das perguntas em portugues (Sim, Nao, Cancelar); a janela da empresa e da filial volta a mostrar a validade do certificado; NF-e/CT-e cancelada que so veio como resumo passa a mostrar o numero da nota; a linha cancelada fica vermelha de ponta a ponta, sem faixas brancas entre as colunas; botoes Matriz/Filial com cantos arredondados",
+ "sha256": "EB7750003E5DD463FEE6705C16BC13708D0B3D16B6D040F0420A5B16A4F3F732"
 }
