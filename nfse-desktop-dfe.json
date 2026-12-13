@@ -1,6 +1,6 @@
 {
- "versao": "2.1.36",
+ "versao": "2.1.37",
  "url": "https://github.com/fiscalbasell/nfdh/raw/refs/heads/main/NFSe-Desktop-DFe-Setup.exe",
- "notas": "Enviar para a nuvem (opcional): em Configuracoes > Avancado, cole a chave criada em fiscalbase.com.br/minha-conta (aba Integracoes) e escolha as empresas para consultar as suas notas no ChatGPT, no Claude ou em outra IA; sobem de hora em hora um resumo e uma planilha dos ultimos 3 meses, sem XML, certificado ou senha; nada sobe sem a chave; a assinatura agora e conferida na abertura e a cada 24 h, e sem internet o app segue funcionando por ate 7 dias",
- "sha256": "2334215C50EA86BA05EDF9F74260E97AA2A9C67B0AD23E0A3060239576B3B7CB"
+ "notas": "Correcao: a busca de NF-e e CT-e falhava com [Errno 2] No such file or directory nas empresas que dividem o certificado com uma filial marcada para nao baixar NF-e/CT-e; agora a matriz e as outras filiais voltam a ser consultadas normalmente",
+ "sha256": "3248AC16EC6F9ED016904D2157042C8BBDB5FAB358AE11C0D11421690B1A56D0"
 }
