@@ -1,6 +1,6 @@
 {
- "versao": "2.1.40",
+ "versao": "2.1.41",
  "url": "https://github.com/fiscalbasell/nfdh/raw/refs/heads/main/NFSe-Desktop-DFe-Setup.exe",
- "notas": "Botoes das perguntas em portugues (Sim, Nao, Cancelar); a janela da empresa e da filial volta a mostrar a validade do certificado; NF-e/CT-e cancelada que so veio como resumo passa a mostrar o numero da nota; a linha cancelada fica vermelha de ponta a ponta, sem faixas brancas entre as colunas; botoes Matriz/Filial com cantos arredondados",
- "sha256": "EB7750003E5DD463FEE6705C16BC13708D0B3D16B6D040F0420A5B16A4F3F732"
+ "notas": "Card de valor bruto dos servicos nas telas de NFS-e; calendario do periodo com as setas de mes de volta e visual novo; coluna Status das NF-e e CT-e com icones no lugar dos emojis, alinhados a esquerda e com espaco para 6; nova ilustracao quando o filtro nao encontra nenhum documento: plataforma em pixel vazia, com blocos ocos, documentos que sumiram e um buraco no chao, em traco fino e nas cores do tema claro e escuro; tabelas, menus, listas, calendario e dicas sem conteudo quadrado sobre os cantos arredondados",
+ "sha256": "697B412C38C7A3CE489E49D47654BFE4D85C079361FEC9832D5CBFC8D6FC2E3C"
 }
