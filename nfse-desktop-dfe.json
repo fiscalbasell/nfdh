@@ -1,6 +1,6 @@
 {
- "versao": "2.1.41",
+ "versao": "2.1.42",
  "url": "https://github.com/fiscalbasell/nfdh/raw/refs/heads/main/NFSe-Desktop-DFe-Setup.exe",
- "notas": "Card de valor bruto dos servicos nas telas de NFS-e; calendario do periodo com as setas de mes de volta e visual novo; coluna Status das NF-e e CT-e com icones no lugar dos emojis, alinhados a esquerda e com espaco para 6; nova ilustracao quando o filtro nao encontra nenhum documento: plataforma em pixel vazia, com blocos ocos, documentos que sumiram e um buraco no chao, em traco fino e nas cores do tema claro e escuro; tabelas, menus, listas, calendario e dicas sem conteudo quadrado sobre os cantos arredondados",
- "sha256": "697B412C38C7A3CE489E49D47654BFE4D85C079361FEC9832D5CBFC8D6FC2E3C"
+ "notas": "Correcao: a troca de tela (Painel, NFS-e Emitidas e Recebidas) voltou a ser rapida; na 2.1.41 o card de valor bruto procurava XML de notas antigas em todas as pastas a cada troca. Icones das tabelas desenhados uma vez e reaproveitados (rolagem e mouse mais leves).",
+ "sha256": "9EAFE5900E21A828B5635176D34B4D496335C165C4A3D8FC179EBC014B7A008B"
 }
