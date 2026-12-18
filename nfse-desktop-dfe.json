@@ -1,6 +1,6 @@
 {
- "versao": "2.1.42",
+ "versao": "2.1.43",
  "url": "https://github.com/fiscalbasell/nfdh/raw/refs/heads/main/NFSe-Desktop-DFe-Setup.exe",
- "notas": "Correcao: a troca de tela (Painel, NFS-e Emitidas e Recebidas) voltou a ser rapida; na 2.1.41 o card de valor bruto procurava XML de notas antigas em todas as pastas a cada troca. Icones das tabelas desenhados uma vez e reaproveitados (rolagem e mouse mais leves).",
- "sha256": "9EAFE5900E21A828B5635176D34B4D496335C165C4A3D8FC179EBC014B7A008B"
+ "notas": "Novo: aba Documentos relacionados das NF-e e CT-e mostra devolucao, complementar, ajuste e outras notas referenciadas no XML, nos dois sentidos (inclusive a nota original fora do programa, pela chave). Correcao: com dois monitores de escalas diferentes, listas dos campos de selecao, menus e calendario abriam 25% maiores.",
+ "sha256": "94EB28C687798D735A984CF141B549D24055C755334169915BAB7794504CE1A1"
 }
